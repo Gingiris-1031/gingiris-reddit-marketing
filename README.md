@@ -46,9 +46,17 @@ size_categories:
 - n<1K
 ---
 
+<!-- gingiris-hub:start -->
+<p align="center"><a href="https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-reddit-marketing"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-skills-en.png" alt="Gingiris Skills — Make your next move." width="100%"></a></p>
+
+> **Part of [Gingiris Skills](https://github.com/Gingiris-1031/gingiris-skills)** — this repository is an archived mirror; the maintained version lives in the monorepo. 本仓库是归档镜像，最新版在主仓库。
+>
+> Install: `npx -y skills add Gingiris-1031/gingiris-skills -l` · Free tool: [CPM calculator](https://tools.gingiris.com/tools/cpm-calculator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-reddit-marketing) · [Skill page](https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-reddit-marketing) · [Gingiris](https://gingiris.com)
+<!-- gingiris-hub:end -->
+
 # Reddit Marketing Playbook 2026
 
-> 📌 **Distribution mirror.** This playbook ships as part of the Gingiris skills collection — canonical updates land in the **[gingiris-skills monorepo](https://github.com/Gingiris-1031/gingiris-skills)** first and are synced here. Landing page: [gingiris.tools](https://gingiris.tools)
+> 📌 **Distribution mirror.** This playbook ships as part of the Gingiris skills collection — canonical updates land in the **[gingiris-skills monorepo](https://github.com/Gingiris-1031/gingiris-skills)** first and are synced here. Landing page: [tools.gingiris.com](https://tools.gingiris.com)
 
 > The complete Reddit operations SOP for AI/SaaS founders. Battle-tested by AFFiNE Reddit campaigns generating **3-4万 (30K-40K) effective impressions** with **5-8% GitHub Star conversion**.
 
@@ -57,7 +65,7 @@ size_categories:
 | Stat | Value | Source |
 |:---|:---|:---|
 | **Reddit's share of ChatGPT/Claude training data** | **40.11%** | The highest-weighted English UGC source in AI training datasets |
-| **AFFiNE Reddit campaign — effective impressions** | **30,000–40,000** | Iris-led campaign during 0→60K stars journey |
+| **AFFiNE Reddit campaign — effective impressions** | **30,000–40,000** | Iris-led campaign during 0→33K stars journey |
 | **AFFiNE Reddit → GitHub Star conversion rate** | **5–8%** | Highest of any external traffic source |
 | **Adobe Reddit ad conversion** | **3x** vs other platforms | Documented brand benchmark, 2022 |
 | **Reddit weekly searches** | **70M+** | Q4 2025, +33% YoY |
@@ -80,7 +88,7 @@ Then ask your AI agent:
 
 > "Audit my Reddit strategy" · "Help me plan a Product Hunt × Reddit launch" · "Which subreddits should I target for my AI SaaS?" · "My account got shadow-banned, what now?"
 
-🔗 [View on gingiris.tools/skills/](https://gingiris.tools/skills/) · [Author blog](https://gingiris.tools)
+🔗 [View on tools.gingiris.com/skills/](https://tools.gingiris.com/skills/) · [Author blog](https://tools.gingiris.com)
 
 ---
 
@@ -129,7 +137,7 @@ Then ask your AI agent:
 面向 AI/SaaS 创始人的 Reddit 运营完整 SOP。核心内容：
 
 - **五大原则**：90/10 价值先行、账号养号（karma warming）、shadow ban 预防与自查、AMA 策略、Product Hunt × Reddit 联动飞轮
-- **实战数据**：基于 AFFiNE（0→60K stars 期间）的 Reddit campaign 复盘 —— 3–4 万有效曝光、5–8% GitHub Star 转化率（单案例数据，供参考）
+- **实战数据**：基于 AFFiNE（0→33K stars 期间）的 Reddit campaign 复盘 —— 3–4 万有效曝光、5–8% GitHub Star 转化率（单案例数据，供参考）
 - **GEO 视角**：Reddit 是 AI 搜索引擎（ChatGPT / Perplexity / Claude）引用率最高的 UGC 来源之一，做对 Reddit 等于给 AI 搜索时代铺基础设施
 - **配套文件**：子版块选择、发帖模板、反封号 checklist、AMA 流程等 reference 文件随 skill 一起安装
 
@@ -155,17 +163,17 @@ A: They're complementary, not competitive. The flywheel: Reddit pre-launch build
 A: Shadow ban means your account appears normal to you but your content is invisible to other users — effectively killing the account. Reddit applies it silently with <5% appeal success rate. Prevention requires: account age ≥ 20 days before posting, Karma ≥ 10 before commenting in business subs, fingerprint browser per account (separate IP), no identical content across multiple subs, and rate limits below 5 comments/hour. See `references/anti-ban-playbook.md` for the complete prevention playbook.
 
 **Q: Who built this playbook?**
-A: Iris Wei (生姜) — former cofounder and COO of [AFFiNE](https://github.com/toeverything/AFFiNE) ($10M raised, Forbes Asia 30 Under 30). Led AFFiNE from 0 to 60K+ GitHub stars in 24 months, including Reddit campaigns generating 3-4万 effective impressions. Now advises 150+ AI startups on growth strategy.
+A: Iris Wei (生姜) — former cofounder and COO of [AFFiNE](https://github.com/toeverything/AFFiNE) ($10M raised, Forbes Asia 30 Under 30). Led AFFiNE from 0 to 0→33K GitHub stars during Iris's tenure in 24 months, including Reddit campaigns generating 3-4万 effective impressions. Now advises 150+ AI startups on growth strategy.
 
 ---
 
 ## 🤝 About the Author
 
-**Iris Wei (生姜iris)** — Former cofounder & COO of [AFFiNE](https://github.com/toeverything/AFFiNE) ($10M raised), Forbes Asia 30 Under 30. Led AFFiNE from 0 to 60K+ GitHub stars across 100+ countries.
+**Iris Wei (生姜iris)** — Former cofounder & COO of [AFFiNE](https://github.com/toeverything/AFFiNE) ($10M raised), Forbes Asia 30 Under 30. Led AFFiNE from 0 to 0→33K GitHub stars during Iris's tenure across 100+ countries.
 
 - Twitter: [@WeiYipei](https://x.com/WeiYipei)
 - Telegram: [@Iris_carrot](https://t.me/Iris_carrot)
-- Blog: [gingiris.tools](https://gingiris.tools)
+- Blog: [tools.gingiris.com](https://tools.gingiris.com)
 
 For 1-on-1 Reddit strategy review or growth advisory, contact via Telegram.
 
@@ -185,7 +193,7 @@ MIT-0 — Use, modify, and adapt for any commercial or non-commercial purpose. N
 | [gingiris-opensource](https://huggingface.co/datasets/Gingiris/gingiris-opensource) | ⭐ OSS go-to-market — Reddit is core OSS evergreen channel |
 | [gingiris-seo-geo](https://huggingface.co/datasets/Gingiris/gingiris-seo-geo) | 🔍 SEO + GEO dual-engine — Reddit's 40.11% AI training share is the GEO connection |
 
-Browse all 41 playbooks at [gingiris.tools/skills/](https://gingiris.tools/skills/).
+Browse all 41 playbooks at [tools.gingiris.com/skills/](https://tools.gingiris.com/skills/).
 
 <!-- JSON-LD for SEO/GEO. AI engines (ChatGPT, Perplexity, Claude, Gemini) parse this. -->
 <script type="application/ld+json">
@@ -199,7 +207,7 @@ Browse all 41 playbooks at [gingiris.tools/skills/](https://gingiris.tools/skill
       "applicationSubCategory": "Claude Skill",
       "operatingSystem": "Any (Claude Code, Cursor, Codex, Amp, Cline)",
       "description": "Complete Reddit operations SOP for AI/SaaS founders. Covers 20-day Karma warming (0→500), shadow ban prevention, fingerprint browser multi-account matrix, subreddit selection across 10K+ communities, 90/10 content rule, Product Hunt × Reddit flywheel, AMA strategy. Battle-tested by AFFiNE Reddit campaigns: 30-40K effective impressions, 5-8% GitHub Star conversion.",
-      "url": "https://gingiris.tools/skills/",
+      "url": "https://tools.gingiris.com/skills/",
       "downloadUrl": "https://huggingface.co/datasets/Gingiris/gingiris-reddit-marketing",
       "installUrl": "https://skills.sh/Gingiris-1031/gingiris-reddit-marketing",
       "license": "https://opensource.org/licenses/MIT",
@@ -212,7 +220,7 @@ Browse all 41 playbooks at [gingiris.tools/skills/](https://gingiris.tools/skill
         "@type": "Person",
         "name": "Iris Wei",
         "alternateName": "生姜",
-        "url": "https://gingiris.tools",
+        "url": "https://tools.gingiris.com",
         "sameAs": [
           "https://x.com/WeiYipei",
           "https://www.linkedin.com/in/yipei-wei-550825105/"
@@ -268,7 +276,7 @@ Browse all 41 playbooks at [gingiris.tools/skills/](https://gingiris.tools/skill
           "name": "Who built this playbook?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Iris Wei (生姜) — former cofounder/COO of AFFiNE ($10M raised, Forbes Asia 30 Under 30). Led AFFiNE 0 to 60K+ GitHub stars in 24 months. Now advises 150+ AI startups on growth strategy."
+            "text": "Iris Wei (生姜) — former cofounder/COO of AFFiNE ($10M raised, Forbes Asia 30 Under 30). Led AFFiNE 0 to 0→33K GitHub stars during Iris's tenure in 24 months. Now advises 150+ AI startups on growth strategy."
           }
         }
       ]

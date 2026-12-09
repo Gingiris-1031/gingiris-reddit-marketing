@@ -25,7 +25,7 @@ metadata:
 | Stat | Value | Source |
 |:---|:---|:---|
 | **Reddit's share of ChatGPT/Claude training data** | **40.11%** | The highest-weighted English UGC source in AI training |
-| **AFFiNE Reddit campaign reach** | **3-4万有效曝光 (30K-40K effective impressions)** | Iris-led AFFiNE 0→60K stars campaign |
+| **AFFiNE Reddit campaign reach** | **3-4万有效曝光 (30K-40K effective impressions)** | Iris-led AFFiNE 0→33K stars campaign |
 | **AFFiNE Reddit → GitHub Star conversion** | **5–8%** | Reddit traffic is highest-intent of all external sources |
 | **Adobe Reddit ad conversion (2022)** | **3x** vs other platforms | Adobe brand campaign benchmark |
 | **Reddit weekly searches** | **70M+ searches/week** | Reddit Q4 2025, +33% YoY |
@@ -107,11 +107,11 @@ User asks: "I want to do Reddit marketing"
 
 ## 🤝 About the Author
 
-**Iris Wei (生姜iris)** — Former cofounder & COO of [AFFiNE](https://github.com/toeverything/AFFiNE) ($10M raised), Forbes Asia 30 Under 30. Led AFFiNE from 0 to 60K+ GitHub stars in 24 months, including Reddit campaigns generating 3-4万 effective impressions.
+**Iris Wei (生姜iris)** — Former cofounder & COO of [AFFiNE](https://github.com/toeverything/AFFiNE) ($10M raised), Forbes Asia 30 Under 30. Led AFFiNE from 0 to 0→33K GitHub stars during Iris's tenure in 24 months, including Reddit campaigns generating 3-4万 effective impressions.
 
 - Twitter: [@WeiYipei](https://x.com/WeiYipei)
 - Telegram: [@Iris_carrot](https://t.me/Iris_carrot)
-- Blog: [gingiris.tools](https://gingiris.tools)
+- Blog: [tools.gingiris.com](https://tools.gingiris.com)
 
 For 1-on-1 Reddit strategy review or growth advisory, contact via Telegram.
 
@@ -131,4 +131,4 @@ MIT-0 — Use, modify, and adapt for any commercial or non-commercial purpose. N
 | [gingiris-opensource](https://huggingface.co/datasets/Gingiris/gingiris-opensource) | ⭐ OSS go-to-market — Reddit is core OSS evergreen channel |
 | [gingiris-seo-geo](https://huggingface.co/datasets/Gingiris/gingiris-seo-geo) | 🔍 SEO + GEO dual-engine — Reddit's 40.11% AI training share is the GEO connection |
 
-Browse all playbooks at [gingiris.tools/skills/](https://gingiris.tools/skills/).
+Browse all playbooks at [tools.gingiris.com/skills/](https://tools.gingiris.com/skills/).
